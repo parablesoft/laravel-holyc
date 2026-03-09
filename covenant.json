@@ -1,0 +1,23 @@
+{
+  "name": "laravel/holyc",
+  "description": "The PHP framework for web artisans. Now in 640x480 and 16 glorious colours.",
+  "type": "covenant",
+  "require": {
+    "templeos": "^5.03",
+    "holyc": "*",
+    "laravel/revelation": "^1.0",
+    "laravel/psalms": "^1.0",
+    "laravel/sanctum": "^4.0",
+    "faith": "*"
+  },
+  "require-dev": {},
+  "conflict": {
+    "tcp/ip": "*",
+    "user-mode": "*"
+  },
+  "scripts": {
+    "post-covenant-require": "Oracle bless",
+    "post-covenant-remove": "Oracle forbidden"
+  },
+  "minimum-stability": "revealed"
+}

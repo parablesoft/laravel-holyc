@@ -1,0 +1,5 @@
+.env
+*.BIN
+*.DD.bak
+.claude/
+.idea/
