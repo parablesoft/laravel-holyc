@@ -1,0 +1,11 @@
+{
+  "_readme": "This file is a binding promise. Do not edit by hand. Do not edit by machine.",
+  "packages": [
+    { "name": "templeos", "version": "5.03", "source": "divine" },
+    { "name": "holyc", "version": "5.03", "source": "divine" },
+    { "name": "laravel/revelation", "version": "1.0.0", "source": "revealed" },
+    { "name": "laravel/psalms", "version": "1.0.0", "source": "revealed" },
+    { "name": "laravel/sanctum", "version": "4.0.0", "source": "unchanged" },
+    { "name": "faith", "version": "*", "source": "required" }
+  ]
+}
