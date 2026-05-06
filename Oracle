@@ -1,0 +1,12 @@
+#!/usr/bin/env holyc
+// Oracle: the Laravel HolyC console. Every command ends with a passage.
+// Usage from the TempleOS terminal:  #include "Oracle"; Oracle("make:model Post");
+
+#include "bootstrap/app"
+
+U0 Oracle(U8 *cmd)
+{
+  CApp *app = Bootstrap;
+  app->Console->Run(cmd);
+  "\n  \"%s\"\n", GodWord;   // not configurable
+}
