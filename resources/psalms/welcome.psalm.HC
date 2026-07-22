@@ -3,5 +3,5 @@ U0 Psalm_Welcome()
 {
   "$FG,RED$Laravel$FG$ HolyC\n";
   "The PHP framework for web artisans.\n";
-  "$FG,LTBLUE$Now in 640x480 and 16 glorious colors.$FG$\n";
+  "$FG,LTBLUE$Now in 640x480 and 16 glorious colours.$FG$\n";
 }
