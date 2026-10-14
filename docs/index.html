@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Laravel HolyC - The PHP Framework For Web Artisans</title>
+<style>
+  /* 16-colour VGA palette only. */
+  html, body { margin: 0; background: #000; }
+  body { display: grid; place-items: center; min-height: 100vh; }
+  .screen {
+    width: 640px; height: 480px; overflow: hidden; box-sizing: border-box; padding: 10px 16px;
+    background: #000; color: #AAAAAA; font: 12px/1.3 "Courier New", Courier, monospace;
+  }
+  a { color: #55FFFF; text-decoration: none; }
+  h1 { margin: 0; color: #FF5555; font-size: 22px; }
+  h2 { margin: 10px 0 2px; color: #FFFF55; font-size: 13px; }
+  p { margin: 2px 0; }
+  .hero { display: flex; gap: 16px; align-items: center; border-bottom: 1px solid #555555; padding-bottom: 8px; }
+  .hero img { width: 80px; height: 72px; image-rendering: pixelated; }
+  .white { color: #FFFFFF; }
+  .btn { display: inline-block; margin: 6px 6px 0 0; padding: 1px 8px; background: #AA0000; color: #FFFFFF; border: 1px solid #FF5555; }
+  .btn.alt { background: #0000AA; border-color: #5555FF; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+  ul { margin: 2px 0; padding-left: 16px; }
+  .chart { width: 280px; height: 130px; display: block; }
+  .cursor::after { content: "_"; color: #FFFFFF; animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  footer { margin-top: 6px; border-top: 1px solid #555555; padding-top: 4px; color: #555555; font-size: 11px; }
+</style>
+</head>
+<body>
+<main class="screen">
+  <header class="hero">
+    <img src="hero.svg" alt="Laravel HolyC logo">
+    <div>
+      <h1>Laravel HolyC</h1>
+      <p class="white">The PHP framework for web artisans - now in 640x480 and 16 glorious colours.</p>
+      <a class="btn" href="../README.md">Get started</a>
+      <a class="btn alt" href="#learn">From Zero to Divine</a>
+    </div>
+  </header>
+
+  <div class="cols">
+    <section>
+      <h2>Everything you love, renamed</h2>
+      <ul>
+        <li><span class="white">Oracle</span> replies to every command with a passage.</li>
+        <li><span class="white">Revelation ORM</span>: models revealed, not queried.</li>
+        <li><span class="white">Psalms</span> render in 16 colours. Dark mode cannot be turned off.</li>
+        <li><span class="white">Covenant require</span> is a binding promise.</li>
+        <li><span class="white">Exodus</span>, <span class="white">Pilgrimage</span>, and <span class="white">Sanctum</span> (unchanged).</li>
+      </ul>
+      <h2>Networking</h2>
+      <p>TempleOS has no TCP/IP stack. Routing is resolved by divine intervention. Requests arrive when they are meant to. Response time: eternal.</p>
+      <h2>Install</h2>
+      <p>Step 1: Install TempleOS.<br>Step 2: There is no step 2.</p>
+    </section>
+    <section>
+      <h2>Benchmarks</h2>
+      <img class="chart" src="benchmark.svg" alt="HolyC wins on spiritual throughput">
+      <h2 id="learn">From Zero to Divine</h2>
+      <ul>
+        <li>Installing TempleOS (4 min)</li>
+        <li>There Is No Step 2 (0 min)</li>
+        <li>Your First Revelation (11 min)</li>
+        <li>Waiting for a Request (&#8734;)</li>
+      </ul>
+      <h2>Laracon</h2>
+      <p>"Shipping to Ring 0 on Day One."</p>
+    </section>
+  </div>
+
+  <footer>C:/Home/Laravel&gt; Oracle serve <span class="cursor"></span> &nbsp; &middot; &nbsp; A parody by <a href="https://parablesoft.com">ParableSoft</a>. Not affiliated with Laravel LLC.</footer>
+</main>
+</body>
+</html>
