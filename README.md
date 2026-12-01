@@ -8,6 +8,7 @@ Laravel HolyC is a port of the Laravel framework to HolyC, the systems language 
 
 > The landing page is at [docs/index.html](docs/index.html). The launch thread is in [ANNOUNCEMENT.md](ANNOUNCEMENT.md).
 
+> **Disclaimer:** This is a parody project by [ParableSoft](https://parablesoft.com). It is not affiliated with, endorsed by, or related to Laravel, Laravel LLC, Taylor Otwell, or any Laravel contributor or company. Laravel is a trademark of Laravel LLC. Nothing here works, by design.
 
 ## Requirements
 
@@ -148,3 +149,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Pull requests must be written in HolyC. 
 ## License
 
 MIT. Public domain was considered, but the original author already did that.
+
+## About ParableSoft
+
+Laravel HolyC is a joke. ParableSoft is not. We build CPQ, manufacturing, CRM, and AI workflow software for manufacturers, distributors, and dealers of highly configurable products, as our own SaaS platforms, licensable core technology, or fully custom solutions. We invest the time to understand your business before we write a single line of code, and we write it in languages with a network stack.
+
+If you need software built, get in touch at [hello@parablesoft.com](mailto:hello@parablesoft.com) or [parablesoft.com](https://parablesoft.com).
