@@ -16,7 +16,6 @@
 COBOL is skipped because someone already did it.
 
 - **Laravel 77 (Fortran):** the routes file ships as punch cards.
-- **Laravel Brainfuck:** the whole welcome page is one unreadable line of symbols.
 - **Laravel Excel:** Eloquent queries become VLOOKUPs, and the database is a spreadsheet tab.
 - **Laravel Scratch:** controllers are built from drag-and-drop blocks, with a cat mascot.
 - **Laravel ASM:** "Zero-overhead Blade" with hand-rolled syscalls.
