@@ -6,7 +6,7 @@
 
 Laravel HolyC is a port of the Laravel framework to HolyC, the systems language of TempleOS. Following the Go and Rust ports, we felt the community deserved an option with no memory protection, no user mode, and no network stack. We believe this is the most faithful port yet.
 
-> The landing page is at [docs/index.html](docs/index.html). The launch thread is in [ANNOUNCEMENT.md](ANNOUNCEMENT.md).
+> The landing page is at [docs/index.html](docs/index.html).
 
 > **Disclaimer:** This is a parody project by [ParableSoft](https://parablesoft.com). It is not affiliated with, endorsed by, or related to Laravel, Laravel LLC, Taylor Otwell, or any Laravel contributor or company. Laravel is a trademark of Laravel LLC. Nothing here works, by design.
 
